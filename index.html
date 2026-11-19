@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Record Management</title>
+</head>
+<body>
+
+    <h2>Employee Record Management</h2>
+
+    <form action="UpdateEmp.jsp" method="post">
+
+        <label>Employee Number:</label>
+        <input type="text" name="txtEno" required>
+        <br><br>
+
+        <label>Name:</label>
+        <input type="text" name="txtName" required>
+        <br><br>
+
+        <label>Age:</label>
+        <input type="number" name="txtAge" min="18" required>
+        <br><br>
+
+        <label>Designation:</label>
+        <input type="text" name="txtDesg" required>
+        <br><br>
+
+        <label>Salary:</label>
+        <input type="number" name="txtSal" min="0" step="0.01" required>
+        <br><br>
+
+        <button type="submit">Update Employee</button>
+
+    </form>
+
+</body>
+</html>
